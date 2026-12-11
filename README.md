@@ -17,7 +17,7 @@ I build full-stack web apps with **ASP.NET Core** and **Angular**, and ship them
 | --- | --- | --- |
 | [**NeuroPath**](https://github.com/ninoleladze/NeuroPath) · [demo](https://neuropath-2xn0.onrender.com) | Brain-training platform with 8 browser games, courses and gamification | Angular 22, .NET 10, PostgreSQL |
 | [**PinkShop**](https://github.com/ninoleladze/javascriptOnlineShop) · [demo](https://javascript-online-shop.vercel.app/) | E-commerce storefront with filters, cart & auth | JavaScript, Bootstrap 4, REST API |
-| [**MarketCore**](https://github.com/ninoleladze/MarketCore) · | E-commerce with real-time order tracking | Angular, .NET 8, Redis |
+| [**MarketCore**](https://github.com/ninoleladze/MarketCore)  | E-commerce with real-time order tracking | Angular, .NET 8, Redis |
 | [**LinearFactory**](https://github.com/ninoleladze/LinearFactory) · [demo](https://linearfactory.onrender.com) | Manufacturing execution system with live dashboards | Angular 21, .NET 8, SignalR |
 | [**DigitalBank**](https://github.com/ninoleladze/DigitalBank) · [demo](https://digitalbank-zev8.onrender.com) | Full-stack banking app in Clean Architecture | Angular 21, ASP.NET Core, SQL Server |
 
