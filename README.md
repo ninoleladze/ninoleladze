@@ -6,9 +6,9 @@ I build full-stack web apps with **ASP.NET Core** and **Angular**, and ship them
 ## 🛠 Tech stack
 
 **Backend:** C#, .NET 8/10, ASP.NET Core Web API, EF Core, SignalR, Identity/JWT, MediatR (CQRS)
-**Frontend:** TypeScript, Angular, NgRx, Tailwind CSS
+**Frontend:** TypeScript, JavaScript, Angular, NgRx, Tailwind CSS, Bootstrap
 **Data:** PostgreSQL, SQL Server, Redis
-**DevOps:** Docker, GitHub Actions, Nginx, Render
+**DevOps:** Docker, GitHub Actions, Nginx, Render, Vercel
 **Testing:** xUnit, Moq, Vitest
 
 ## 🚀 Featured projects
@@ -16,10 +16,10 @@ I build full-stack web apps with **ASP.NET Core** and **Angular**, and ship them
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**NeuroPath**](https://github.com/ninoleladze/NeuroPath) · [demo](https://neuropath-2xn0.onrender.com) | Brain-training platform with 8 browser games, courses and gamification | Angular 22, .NET 10, PostgreSQL |
-| [**AuctionPlatformGe**](https://github.com/ninoleladze/AuctionPlatformGe) | Real-time auctions with live bidding and Payze payments | Angular 21, .NET 10, SignalR |
-| [**MarketCore**](https://github.com/ninoleladze/MarketCore) | E-commerce with real-time order tracking | Angular, .NET 8, Redis |
-| [**LinearFactory**](https://github.com/ninoleladze/LinearFactory) | Manufacturing execution system with live dashboards | Angular 21, .NET 8, SignalR |
-| [**DigitalBank**](https://github.com/ninoleladze/DigitalBank) | Full-stack banking app in Clean Architecture | Angular 21, ASP.NET Core, SQL Server |
+| [**PinkShop**](https://github.com/ninoleladze/javascriptOnlineShop) · [demo](https://javascript-online-shop.vercel.app/) | E-commerce storefront with filters, cart & auth | JavaScript, Bootstrap 4, REST API |
+| [**MarketCore**](https://github.com/ninoleladze/MarketCore) · [demo](market-core-86ad.vercel.app/) | E-commerce with real-time order tracking | Angular, .NET 8, Redis |
+| [**LinearFactory**](https://github.com/ninoleladze/LinearFactory) · [demo](https://linearfactory.onrender.com) | Manufacturing execution system with live dashboards | Angular 21, .NET 8, SignalR |
+| [**DigitalBank**](https://github.com/ninoleladze/DigitalBank) · [demo](https://digitalbank-zev8.onrender.com) | Full-stack banking app in Clean Architecture | Angular 21, ASP.NET Core, SQL Server |
 
 ## 📫 Contact
 
