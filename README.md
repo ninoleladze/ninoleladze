@@ -14,7 +14,7 @@ I build full-stack web apps with **ASP.NET Core** and **Angular**, and ship them
 ## 🚀 Featured projects
 
 | Project | What it is | Stack |
-| ---   | --- | --- |
+| --- | --- | --- |
 | [**NeuroPath**](https://github.com/ninoleladze/NeuroPath) · [demo](https://neuropath-2xn0.onrender.com) | Brain-training platform with 8 browser games, courses and gamification | Angular 22, .NET 10, PostgreSQL |
 | [**PinkShop**](https://github.com/ninoleladze/javascriptOnlineShop) · [demo](https://javascript-online-shop.vercel.app/) | E-commerce storefront with filters, cart & auth | JavaScript, Bootstrap 4, REST API |
 | [**MarketCore**](https://github.com/ninoleladze/MarketCore)  | E-commerce with real-time order tracking | Angular, .NET 8, Redis |
