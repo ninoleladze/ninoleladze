@@ -1,27 +1,18 @@
-# Hi, I'm Nino Leladze 👋
+### Nino Leladze
 
-Computer Science student at **Caucasus University** and **EPAM Campus .NET** graduate.
-I build full-stack web apps with **ASP.NET Core** and **Angular**, and ship them to production.
+Computer Science student at Caucasus University, finished the EPAM Campus .NET program.
+I mostly write C# / ASP.NET Core on the backend and Angular on the front, and I like getting
+my projects actually running somewhere people can click on them.
 
-## 🛠 Tech stack
+**Things I've built** (each has a live version; the free servers sleep, so the first load can take a minute):
 
-**Backend:** C#, .NET 8/10, ASP.NET Core Web API, EF Core, SignalR, Identity/JWT, MediatR (CQRS)
-**Frontend:** TypeScript, JavaScript, Angular, NgRx, Tailwind CSS, Bootstrap
-**Data:** PostgreSQL, SQL Server, MySQL, Redis
-**DevOps:** Docker, GitHub Actions, Nginx, Render, Vercel
-**Testing:** xUnit, Moq, Vitest
+- **[NeuroPath](https://github.com/ninoleladze/NeuroPath)**: brain-training site with small browser games, courses, streaks and leaderboards. .NET 10, Angular, PostgreSQL. [live](https://neuropath-2xn0.onrender.com)
+- **[MarketCore](https://github.com/ninoleladze/MarketCore)**: online store with cart, checkout, admin panel and order status updates over SignalR. .NET 8, Angular, MySQL. [live](https://market-core-86ad.vercel.app)
+- **[LinearFactory](https://github.com/ninoleladze/LinearFactory)**: production tracking for a small factory: machines, quality checks, inventory, invoices. .NET 8, Angular, SignalR. [live](https://linearfactory.onrender.com)
+- **[DigitalBank](https://github.com/ninoleladze/DigitalBank)**: banking app with accounts, transfers and cards. ASP.NET Core, Angular, Tailwind. [live](https://digitalbank-zev8.onrender.com)
+- **[TradingPlatform](https://github.com/ninoleladze/TradingPlatform_NL)**: console trading simulator with 2FA, you can run it in the browser as a terminal. C#, .NET 10. [live](https://tradingplatform-nl.onrender.com)
+- **[PinkShop](https://github.com/ninoleladze/javascriptOnlineShop)**: an earlier shop project in plain JavaScript and Bootstrap on top of a REST API. [live](https://javascript-online-shop.vercel.app/)
 
-## 🚀 Featured projects
+**Tools I use:** C#, ASP.NET Core, EF Core, SignalR, MediatR, Angular, TypeScript, PostgreSQL, SQL Server, MySQL, Docker, GitHub Actions, xUnit.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**NeuroPath**](https://github.com/ninoleladze/NeuroPath) · [demo](https://neuropath-2xn0.onrender.com) | Brain-training platform with 8 browser games, courses and gamification | Angular 22, .NET 10, PostgreSQL |
-| [**PinkShop**](https://github.com/ninoleladze/javascriptOnlineShop) <sub>(javascriptOnlineShop)</sub> · [demo](https://javascript-online-shop.vercel.app/) | E-commerce storefront with filters, cart & auth | JavaScript, Bootstrap 4, REST API |
-| [**MarketCore**](https://github.com/ninoleladze/MarketCore) · [demo](https://market-core-86ad.vercel.app) | E-commerce with real-time order tracking and an admin dashboard | Angular 21, .NET 8, SignalR, MySQL |
-| [**LinearFactory**](https://github.com/ninoleladze/LinearFactory) · [demo](https://linearfactory.onrender.com) | Manufacturing execution system with live dashboards | Angular 21, .NET 8, SignalR |
-| [**DigitalBank**](https://github.com/ninoleladze/DigitalBank) · [demo](https://digitalbank-zev8.onrender.com) | Full-stack banking app in Clean Architecture | Angular 21, ASP.NET Core, SQL Server |
-| [**TradingPlatform**](https://github.com/ninoleladze/TradingPlatform_NL) · [demo](https://tradingplatform-nl.onrender.com) | Multi-asset trading simulator with 2FA, run in the browser as a terminal | C#, .NET 10, Docker |
-
-## 📫 Contact
-
-[ninoleladze447@gmail.com](mailto:ninoleladze447@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nino-leladze-447903325)
+Looking for a junior .NET / full-stack role. Reach me at [ninoleladze447@gmail.com](mailto:ninoleladze447@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/nino-leladze-447903325).
