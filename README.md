@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Nino Leladze: .NET + Angular developer. Night scene with a tree full of books, falling petals, and Jigsaw Falling Into Place by Radiohead playing." width="100%">
+<img src="assets/header.svg" alt="Nino Leladze: .NET + Angular developer. Night scene with a tree full of books, falling petals and a Radiohead song playing." width="100%">
 
 <br>
 
