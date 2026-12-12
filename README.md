@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-dark.png">
-  <img alt="გამარჯობა (hello). I'm Nino. I build .NET + Angular apps and put them online." src="assets/head-light.png" width="100%">
-</picture>
+<img src="assets/header.svg" alt="Nino Leladze: .NET + Angular developer. Night scene with a tree full of books, falling petals, and Jigsaw Falling Into Place by Radiohead playing." width="100%">
 
 <br>
 
