@@ -1,4 +1,4 @@
-<img src="assets/header-v3.svg" alt="Nino Leladze: Python and C#/.NET developer. Night scene with a tree full of books, falling petals and a Radiohead song playing." width="100%">
+<img src="assets/header-v4.svg" alt="Nino Leladze: full-stack developer, C#/.NET, Angular and Python. Night scene with a tree full of books, falling petals and a Radiohead song playing." width="100%">
 
 <br>
 
@@ -63,6 +63,9 @@ Electronics shop in plain JavaScript on top of a REST API.<br>
 
 <sub>Click a screenshot to open the live site. They run on free servers that fall asleep, so the first load can take about a minute.</sub>
 
-**Tools I reach for:** Python · C# · ASP.NET Core · EF Core · SQL · PostgreSQL · SQL Server · MySQL · SQLite · RabbitMQ · Angular · TypeScript · Docker · Git · GitHub Actions · pytest · xUnit
+**Backend:** C# · ASP.NET Core · EF Core · SignalR · RabbitMQ · Python · REST APIs  
+**Frontend:** Angular · TypeScript · JavaScript · HTML/CSS · Tailwind · Bootstrap  
+**Data:** SQL · PostgreSQL · SQL Server · MySQL · SQLite  
+**Tools:** Docker · Git · GitHub Actions · xUnit · pytest
 
 Say hi: [ninoleladze447@gmail.com](mailto:ninoleladze447@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nino-leladze-447903325)
