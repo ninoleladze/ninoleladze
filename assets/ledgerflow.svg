@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="1200" height="760" rx="18" fill="#120d2b"/>
+<rect x="0" y="0" width="1200" height="56" rx="18" fill="#1d1538"/><rect x="0" y="38" width="1200" height="18" fill="#1d1538"/>
+<circle cx="34" cy="28" r="8" fill="#ff6b6b"/><circle cx="60" cy="28" r="8" fill="#ffd166"/><circle cx="86" cy="28" r="8" fill="#6bd99b"/>
+<text x="600" y="35" fill="#9d8cc4" font-size="18" text-anchor="middle">LedgerFlow — event-driven payments</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9d8cc4"/></marker></defs>
+<rect x="60" y="330" width="170" height="100" rx="14" fill="#1d1538" stroke="#9d8cc4" stroke-width="2.5"/><text x="145.0" y="376.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">Client</text><text x="145.0" y="406.0" fill="#9d8cc4" font-size="17" text-anchor="middle">HTTP</text>
+<rect x="300" y="315" width="220" height="130" rx="14" fill="#1d1538" stroke="#b18cff" stroke-width="2.5"/><text x="410.0" y="376.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">Gateway</text><text x="410.0" y="406.0" fill="#9d8cc4" font-size="17" text-anchor="middle">YARP · rate limits</text>
+<rect x="610" y="120" width="260" height="120" rx="14" fill="#1d1538" stroke="#6bd99b" stroke-width="2.5"/><text x="740.0" y="176.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">Payments</text><text x="740.0" y="206.0" fill="#9d8cc4" font-size="17" text-anchor="middle">idempotency · saga</text>
+<rect x="610" y="320" width="260" height="120" rx="14" fill="#1d1538" stroke="#6bd99b" stroke-width="2.5"/><text x="740.0" y="376.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">Ledger</text><text x="740.0" y="406.0" fill="#9d8cc4" font-size="17" text-anchor="middle">double-entry</text>
+<rect x="610" y="520" width="260" height="120" rx="14" fill="#1d1538" stroke="#6bd99b" stroke-width="2.5"/><text x="740.0" y="576.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">Notifications</text><text x="740.0" y="606.0" fill="#9d8cc4" font-size="17" text-anchor="middle">idempotent consumer</text>
+<rect x="960" y="300" width="190" height="160" rx="14" fill="#1d1538" stroke="#ffd166" stroke-width="2.5"/><text x="1055.0" y="376.0" fill="#f4ecff" font-size="24" font-weight="600" text-anchor="middle">RabbitMQ</text><text x="1055.0" y="406.0" fill="#9d8cc4" font-size="17" text-anchor="middle">outbox / inbox</text>
+<line x1="230" y1="380" x2="296" y2="380" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="520" y1="360" x2="606" y2="190" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="520" y1="380" x2="606" y2="380" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="520" y1="400" x2="606" y2="570" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="870" y1="185" x2="956" y2="340" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="870" y1="380" x2="956" y2="380" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="956" y1="420" x2="874" y2="575" stroke="#9d8cc4" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="600" y="700" fill="#9d8cc4" font-size="19" text-anchor="middle">.NET 10 · MassTransit · PostgreSQL per service · OpenTelemetry → Jaeger · Testcontainers</text>
+<text x="60" y="110" fill="#f4ecff" font-size="34" font-weight="700">LedgerFlow</text>
+<text x="60" y="148" fill="#cdbdf0" font-size="20">money is never created or lost</text>
+<text x="60" y="178" fill="#cdbdf0" font-size="20">a retry never charges twice</text>
+<text x="60" y="208" fill="#cdbdf0" font-size="20">failures are compensated</text>
+</svg>
