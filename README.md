@@ -5,13 +5,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ninoleladze/jobscraper"><img src="assets/jobscraper.svg" alt="JobScraper terminal output"></a>
+<a href="https://github.com/ninoleladze/jobscraper"><img src="assets/jobscraper-anim.svg" alt="JobScraper terminal output"></a>
 <b><a href="https://github.com/ninoleladze/jobscraper">JobScraper</a></b><br>
 Collects jobs.ge postings every day, reads each one and ranks them against a skill profile.<br>
 <sub>Python · requests · BeautifulSoup · SQLite · pytest · GitHub Actions</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ninoleladze/LedgerFlow"><img src="assets/ledgerflow.svg" alt="LedgerFlow architecture"></a>
+<a href="https://github.com/ninoleladze/LedgerFlow"><img src="assets/ledgerflow-anim.svg" alt="LedgerFlow architecture"></a>
 <b><a href="https://github.com/ninoleladze/LedgerFlow">LedgerFlow</a></b><br>
 Event-driven payments on a double-entry ledger: services talk only through messages.<br>
 <sub>.NET 10 · RabbitMQ · PostgreSQL · OpenTelemetry · Testcontainers</sub>
